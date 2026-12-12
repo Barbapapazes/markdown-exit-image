@@ -2,7 +2,7 @@
   "name": "markdown-exit-image",
   "type": "module",
   "version": "0.0.1",
-  "packageManager": "pnpm@10.22.0+sha512.bf049efe995b28f527fd2b41ae0474ce29186f7edcb3bf545087bd61fbbebb2bf75362d1307fda09c2d288e1e499787ac12d4fcb617a974718a6051f2eee741c",
+  "packageManager": "pnpm@12.27.0+sha512.49a274cf0cd4b3674b4f03c089f686cd7437083d35f4393146f9262c1b3bb7cede18743b849b4d28c48b693952597e8f59da02115c53142b691e38e852088d05",
   "description": "Erase images CLS automatically with this Markdown Exit plugin.",
   "author": "Estéban Soubiran <esteban@soubiran.dev>",
   "license": "MIT",
@@ -40,7 +40,7 @@
     "release": "bumpp"
   },
   "peerDependencies": {
-    "markdown-exit": "1.0.0-beta.6"
+    "markdown-exit": "2.1.3"
   },
   "dependencies": {
     "@unpic/pixels": "^1.3.0",
@@ -48,14 +48,14 @@
     "blurhash": "^2.0.5"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^6.2.0",
+    "@antfu/eslint-config": "^10.0.0",
     "@tsconfig/node20": "^20.1.8",
-    "@types/node": "^24.10.1",
-    "bumpp": "^10.3.1",
-    "eslint": "^9.38.0",
-    "markdown-exit": "1.0.0-beta.6",
-    "taze": "^19.9.0",
+    "@types/node": "^26.6.11",
+    "bumpp": "^12.3.0",
+    "eslint": "^10.16.0",
+    "markdown-exit": "2.1.3",
+    "taze": "^21.3.0",
     "tsdown": "^0.16.6",
-    "vitest": "^4.0.12"
+    "vitest": "^5.1.2"
   }
 }
